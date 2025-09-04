@@ -1,0 +1,17 @@
+-------------------------------------------------------------------------------
+Test set: com.mycompany.tvseriesmanagementapplication1.TVSeriesManagementApplication1Test
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.144 s <<< FAILURE! -- in com.mycompany.tvseriesmanagementapplication1.TVSeriesManagementApplication1Test
+com.mycompany.tvseriesmanagementapplication1.TVSeriesManagementApplication1Test.testMainWithMenuLaunch -- Time elapsed: 0.017 s <<< ERROR!
+java.util.NoSuchElementException
+	at java.base/java.util.Scanner.throwFor(Scanner.java:945)
+	at java.base/java.util.Scanner.next(Scanner.java:1602)
+	at java.base/java.util.Scanner.nextInt(Scanner.java:2267)
+	at java.base/java.util.Scanner.nextInt(Scanner.java:2221)
+	at com.mycompany.tvseriesmanagementapplication1.TVSeriesManagementApplication1.displayMenu(TVSeriesManagementApplication1.java:62)
+	at com.mycompany.tvseriesmanagementapplication1.TVSeriesManagementApplication1.main(TVSeriesManagementApplication1.java:30)
+	at com.mycompany.tvseriesmanagementapplication1.TVSeriesManagementApplication1Test.testMainWithMenuLaunch(TVSeriesManagementApplication1Test.java:32)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
