@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.mycompany.librarymanagementsystem.LibraryManagementSystemTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.003 s -- in com.mycompany.librarymanagementsystem.LibraryManagementSystemTest
